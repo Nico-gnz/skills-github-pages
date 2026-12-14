@@ -1,4 +1,6 @@
 theme: minima
-title: Nico-gnz's personal blog
-description: This is where I share cool stuff about my life
-author: Nico-gnz
+title: Research Notes
+description: "An academic notebook on neuroscience, statistics, research methods, and open science."
+author: Nicolás Guillermo González
+github_username: Nico-gnz
+show_excerpts: true
